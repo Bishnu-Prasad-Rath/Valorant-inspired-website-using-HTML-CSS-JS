@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+ /* Base container */
+.character-display {
+  position: relative;
+  width: 280px;
+  height: 400px;
+  font-family: 'Arial', sans-serif;
+}
+
+.image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.character-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.75) contrast(1.05) saturate(0.85) grayscale(0.15);
+}
+
+.color-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(46, 16, 101, 0.15) 0%,
+    rgba(22, 11, 57, 0.4) 100%
+  );
+  mix-blend-mode: multiply;
+}
+
+.character-details {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  z-index: 2;
+}
+
+.character-details h3 {
+  color: #9a4dff;
+  font-size: 28px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+  letter-spacing: 1.5px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.character-details .subtitle {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+}
+
+.character-details .bio p {
+  color: rgba(235, 235, 235, 0.95);
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 2px;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.7);
+}
+
+    </style>
+</head>
+<body>
+ <div class="character-display">
+  <div class="image-wrapper">
+    <img src="OIP (1).jpg" alt="Valen" class="character-img">
+    <div class="color-overlay"></div>
+  </div>
+  <div class="character-details">
+    <h3>VALEN</h3>
+    <p class="subtitle">The Ghost Commander</p>
+    <div class="bio">
+      <p>A former elite operative</p>
+      <p>turned rebel leader,</p>
+      <p>Valen moves through the</p>
+      <p>shadows, orchestrating</p>
+      <p>strikes that leave the</p>
+      <p>enemy paralyzed before</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
